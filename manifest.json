@@ -130,7 +130,7 @@
     "title": "Inbound Webhook DataSources in Designer",
     "slug": "inbound-webhook-datasources-in-designer",
     "url": "https://support.optisigns.com/hc/en-us/articles/55719322614803-Inbound-Webhook-DataSources-in-Designer",
-    "updated_at": "2026-11-19T22:38:32Z",
+    "updated_at": "2026-11-23T16:23:26Z",
     "hash": "2c1b2e145c202ac5b077bf346a8181c7abd97916aca1e3377beee256b207703b",
     "file": "articles/designer/datasources-and-repeaters/55719322614803-inbound-webhook-datasources-in-designer.md",
     "category": "Designer",
@@ -2230,14 +2230,14 @@
     "title": "Billing: Changing Plans or Screen Counts",
     "slug": "billing-changing-plans-or-screen-counts",
     "url": "https://support.optisigns.com/hc/en-us/articles/1500000493782-Billing-Changing-Plans-or-Screen-Counts",
-    "updated_at": "2026-11-18T20:23:17Z",
-    "hash": "117f8fe322e2e7c4a35c7a9a40f6b6b94416b771b1c5f82243514afa3d32bfe1",
+    "updated_at": "2026-11-23T18:19:02Z",
+    "hash": "4c7c551b9dbf61ec9d44309f0ba9917706e895088d74c0bc2f9db05177bd0c89",
     "file": "articles/accounts-security/billing-account-management/1500000493782-billing-changing-plans-or-screen-counts.md",
     "category": "Accounts & Security",
     "category_slug": "accounts-security",
     "section": "Billing & Account Management",
     "section_slug": "billing-account-management",
-    "openai_file_id": "file-ESNnhWSZY5Qc14H9CGTsR1"
+    "openai_file_id": "file-XS5gTZYYMsUrXTyriGkMym"
   },
   "1500000485202": {
     "id": 1500000485202,
@@ -2608,14 +2608,14 @@
     "title": "Billing Details, Failed Payments & Receipts",
     "slug": "billing-details-failed-payments-receipts",
     "url": "https://support.optisigns.com/hc/en-us/articles/360041587014-Billing-Details-Failed-Payments-Receipts",
-    "updated_at": "2026-11-19T20:34:07Z",
-    "hash": "748296ca10d74f384360933dfa051361e430de808404809153ad407f64542364",
+    "updated_at": "2026-11-23T18:20:03Z",
+    "hash": "4ec76e2dac63355f1888436d4e7517667d4fbeae8303a9f1261e041868d12c2f",
     "file": "articles/accounts-security/billing-account-management/360041587014-billing-details-failed-payments-receipts.md",
     "category": "Accounts & Security",
     "category_slug": "accounts-security",
     "section": "Billing & Account Management",
     "section_slug": "billing-account-management",
-    "openai_file_id": "file-B95fmk3uqmMfZM7ogBisVr"
+    "openai_file_id": "file-KuS9rnzRMCF9HshT7jnTsD"
   },
   "360041570153": {
     "id": 360041570153,
@@ -4820,14 +4820,14 @@
     "title": "How to Use Google Sheets with OptiSigns",
     "slug": "how-to-use-google-sheets-with-optisigns",
     "url": "https://support.optisigns.com/hc/en-us/articles/360056977214-How-to-Use-Google-Sheets-with-OptiSigns",
-    "updated_at": "2026-09-18T19:56:41Z",
-    "hash": "601456e99e3c7555f9eb8b7e75ee0145ae1ca63985601b53d768d42507829da0",
+    "updated_at": "2026-11-23T22:35:01Z",
+    "hash": "b011411793ce21ea1d19150b2f322b6deba6e31f6e950e3979443b8a488542d3",
     "file": "articles/apps-integrations/google-apps/360056977214-how-to-use-google-sheets-with-optisigns.md",
     "category": "Apps & Integrations",
     "category_slug": "apps-integrations",
     "section": "Google Apps",
     "section_slug": "google-apps",
-    "openai_file_id": "file-8DwDtdgoexVNMz3yydpGa9"
+    "openai_file_id": "file-Dq35r6qNKJerAS5TDVa6Ae"
   },
   "360056356414": {
     "id": 360056356414,
@@ -5100,14 +5100,14 @@
     "title": "How to Use the Google Drive App",
     "slug": "how-to-use-the-google-drive-app",
     "url": "https://support.optisigns.com/hc/en-us/articles/360049518313-How-to-Use-the-Google-Drive-App",
-    "updated_at": "2026-10-26T09:22:47Z",
-    "hash": "cc96f501357265216533a229b48b4f0a56578f42d2ce20fdd62e789be80dc787",
+    "updated_at": "2026-11-23T23:38:33Z",
+    "hash": "cd0078990ae85fee5905ba6fc329289ba4ecf19af0a820694ea74561252fc4ab",
     "file": "articles/apps-integrations/google-apps/360049518313-how-to-use-the-google-drive-app.md",
     "category": "Apps & Integrations",
     "category_slug": "apps-integrations",
     "section": "Google Apps",
     "section_slug": "google-apps",
-    "openai_file_id": "file-NjMvxAHG1ymoji8EdbdYPb"
+    "openai_file_id": "file-RScAUpASVf6vTaQyXUdxNe"
   },
   "360049030453": {
     "id": 360049030453,
