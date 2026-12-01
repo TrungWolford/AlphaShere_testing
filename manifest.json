@@ -1,4 +1,32 @@
 {
+  "58092679349907": {
+    "id": 58092679349907,
+    "title": "How to Use the 25Live App",
+    "slug": "how-to-use-the-25live-app",
+    "url": "https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App",
+    "updated_at": "2026-11-30T20:36:41Z",
+    "hash": "d18def62d3b915988428fb42897abe0e0abfef29db2eb79481655fcc2d0d777c",
+    "file": "articles/apps-integrations/calendar/58092679349907-how-to-use-the-25live-app.md",
+    "category": "Apps & Integrations",
+    "category_slug": "apps-integrations",
+    "section": "Calendar",
+    "section_slug": "calendar",
+    "openai_file_id": "file-UnVzckqqqwcoSY6Uoq25Vb"
+  },
+  "57946980891027": {
+    "id": 57946980891027,
+    "title": "OptiSigns Meeting Viewer for Zoom",
+    "slug": "optisigns-meeting-viewer-for-zoom",
+    "url": "https://support.optisigns.com/hc/en-us/articles/57946980891027-OptiSigns-Meeting-Viewer-for-Zoom",
+    "updated_at": "2026-11-30T17:51:01Z",
+    "hash": "8ad93608992f40db9eb0a032a276bb1bfc969419e452fa47aa2c7c226cb94640",
+    "file": "articles/apps-integrations/collaboration-productivity-apps/57946980891027-optisigns-meeting-viewer-for-zoom.md",
+    "category": "Apps & Integrations",
+    "category_slug": "apps-integrations",
+    "section": "Collaboration & Productivity Apps",
+    "section_slug": "collaboration-productivity-apps",
+    "openai_file_id": "file-FCUwmMkZQj8xhbkCRjgfxQ"
+  },
   "57730354923923": {
     "id": 57730354923923,
     "title": "Billing: Purchase Orders, Invoices and Tax Exemption",
@@ -88,7 +116,7 @@
     "title": "How to Display Datadog Dashboards on OptiSigns",
     "slug": "how-to-display-datadog-dashboards-on-optisigns",
     "url": "https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns",
-    "updated_at": "2026-11-25T17:02:49Z",
+    "updated_at": "2026-12-01T04:08:56Z",
     "hash": "586fb9daf32bacebe48861f6abfd3091fcd0aa3ecfc42877a96cad72badefc31",
     "file": "articles/apps-integrations/collaboration-productivity-apps/56493703696659-how-to-display-datadog-dashboards-on-optisigns.md",
     "category": "Apps & Integrations",
@@ -5002,28 +5030,28 @@
     "title": "How to Use the Dropbox App",
     "slug": "how-to-use-the-dropbox-app",
     "url": "https://support.optisigns.com/hc/en-us/articles/360050665413-How-to-Use-the-Dropbox-App",
-    "updated_at": "2026-11-25T18:07:42Z",
-    "hash": "9654dbfecba506bd06f5a45f7b5dba6996ecee936325c55c2718a7eed3162878",
+    "updated_at": "2026-11-30T20:39:35Z",
+    "hash": "315ee937aeb9c02e680d446c240d4d4714efb4fb131989c02deacbb9bf96fa1b",
     "file": "articles/apps-integrations/microsoft-apps/360050665413-how-to-use-the-dropbox-app.md",
     "category": "Apps & Integrations",
     "category_slug": "apps-integrations",
     "section": "Microsoft Apps",
     "section_slug": "microsoft-apps",
-    "openai_file_id": "file-A44kSitU3acbpAPXTUrMLM"
+    "openai_file_id": "file-8ktYqGQQJuDzNEJ6sDz8u8"
   },
   "360050665253": {
     "id": 360050665253,
     "title": "How to Use the OneDrive App",
     "slug": "how-to-use-the-onedrive-app",
     "url": "https://support.optisigns.com/hc/en-us/articles/360050665253-How-to-Use-the-OneDrive-App",
-    "updated_at": "2026-11-25T18:07:47Z",
-    "hash": "fff5f53d8eaed125692dc85652ae7d6f174ce943a4157c166da5441463035dff",
+    "updated_at": "2026-11-30T20:52:59Z",
+    "hash": "c7ea26d256c0f0257662baa99d614a236ceea203c53ea01211dc80dc6b8d94a3",
     "file": "articles/apps-integrations/microsoft-apps/360050665253-how-to-use-the-onedrive-app.md",
     "category": "Apps & Integrations",
     "category_slug": "apps-integrations",
     "section": "Microsoft Apps",
     "section_slug": "microsoft-apps",
-    "openai_file_id": "file-1HS4jkhtqL1dPe8uHhSzJF"
+    "openai_file_id": "file-PVJDDQJYoXJVZ6cG16Kykn"
   },
   "360050664913": {
     "id": 360050664913,
