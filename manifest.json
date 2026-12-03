@@ -4,7 +4,7 @@
     "title": "How to Use the 25Live App",
     "slug": "how-to-use-the-25live-app",
     "url": "https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App",
-    "updated_at": "2026-11-30T20:36:41Z",
+    "updated_at": "2026-12-02T22:54:40Z",
     "hash": "d18def62d3b915988428fb42897abe0e0abfef29db2eb79481655fcc2d0d777c",
     "file": "articles/apps-integrations/calendar/58092679349907-how-to-use-the-25live-app.md",
     "category": "Apps & Integrations",
@@ -2605,17 +2605,17 @@
   },
   "360042736794": {
     "id": 360042736794,
-    "title": "How to set an asset to Live or Expire at specific time",
-    "slug": "how-to-set-an-asset-to-live-or-expire-at-specific-time",
-    "url": "https://support.optisigns.com/hc/en-us/articles/360042736794-How-to-set-an-asset-to-Live-or-Expire-at-specific-time",
-    "updated_at": "2026-11-25T17:19:20Z",
-    "hash": "95b286e4c58b5e37aa293d7b738009e7fe6a94b066b0b27a92777f6e6ced914d",
-    "file": "articles/create-manage-contents/schedule/360042736794-how-to-set-an-asset-to-live-or-expire-at-specific-time.md",
+    "title": "How to Set an Asset to Go Live or Expire at a Specific Time",
+    "slug": "how-to-set-an-asset-to-go-live-or-expire-at-a-specific-time",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360042736794-How-to-Set-an-Asset-to-Go-Live-or-Expire-at-a-Specific-Time",
+    "updated_at": "2026-12-02T23:02:29Z",
+    "hash": "807fe063d86ba43230def8c9095a8edca7123d1e9b2973de7b103f964bd852b7",
+    "file": "articles/create-manage-contents/schedule/360042736794-how-to-set-an-asset-to-go-live-or-expire-at-a-specific-time.md",
     "category": "Create & Manage Contents",
     "category_slug": "create-manage-contents",
     "section": "Schedule",
     "section_slug": "schedule",
-    "openai_file_id": "file-2T6K6giBaSqQQktxQFmgAo"
+    "openai_file_id": "file-HH62SXs9QUQEDgXf5JSRYc"
   },
   "360042143333": {
     "id": 360042143333,
@@ -3168,14 +3168,14 @@
     "title": "How to Contact OptiSigns Support",
     "slug": "how-to-contact-optisigns-support",
     "url": "https://support.optisigns.com/hc/en-us/articles/35626165056787-How-to-Contact-OptiSigns-Support",
-    "updated_at": "2026-11-25T17:59:50Z",
-    "hash": "9d558c0e43cbbfa108b5b68a552aaf7349e9286884286870ad2edcc208f38186",
+    "updated_at": "2026-12-02T20:43:43Z",
+    "hash": "8c9f910ba676e159b81ee27cc22901f7cefad80f4bfb16fe9a9a46d577abddaf",
     "file": "articles/welcome-to-optisigns/getting-started/35626165056787-how-to-contact-optisigns-support.md",
     "category": "Welcome to OptiSigns",
     "category_slug": "welcome-to-optisigns",
     "section": "Getting Started",
     "section_slug": "getting-started",
-    "openai_file_id": "file-C19TNmSJaSSeyuQyGQWmRz"
+    "openai_file_id": "file-PjeePLx23AqmAZEqgCFSpP"
   },
   "29838866920211": {
     "id": 29838866920211,
