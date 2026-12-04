@@ -4,7 +4,7 @@
     "title": "How to Use the 25Live App",
     "slug": "how-to-use-the-25live-app",
     "url": "https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App",
-    "updated_at": "2026-12-02T22:54:40Z",
+    "updated_at": "2026-12-03T20:25:00Z",
     "hash": "d18def62d3b915988428fb42897abe0e0abfef29db2eb79481655fcc2d0d777c",
     "file": "articles/apps-integrations/calendar/58092679349907-how-to-use-the-25live-app.md",
     "category": "Apps & Integrations",
@@ -1040,14 +1040,14 @@
     "title": "How to Create & Use Playlists",
     "slug": "how-to-create-use-playlists",
     "url": "https://support.optisigns.com/hc/en-us/articles/28295104605843-How-to-Create-Use-Playlists",
-    "updated_at": "2026-11-25T20:16:44Z",
-    "hash": "c23d64fee8819b3a7615bfe3029e93470be1b79a24bfb62960bb110464added5",
+    "updated_at": "2026-12-03T20:32:10Z",
+    "hash": "9ba14bcaf941c88e29d4d5f574d02e79088dc71c0bc37911a0b8b08e78e3d212",
     "file": "articles/create-manage-contents/playlist/28295104605843-how-to-create-use-playlists.md",
     "category": "Create & Manage Contents",
     "category_slug": "create-manage-contents",
     "section": "Playlist",
     "section_slug": "playlist",
-    "openai_file_id": "file-VMxFyEAbkgMeZjFDRgXfFu"
+    "openai_file_id": "file-PKruBh3YDT7CmibZ8mYdhs"
   },
   "28140190892307": {
     "id": 28140190892307,
@@ -1432,14 +1432,14 @@
     "title": "OptiSigns - Getting Started Guide",
     "slug": "optisigns-getting-started-guide",
     "url": "https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide",
-    "updated_at": "2026-11-25T17:34:27Z",
-    "hash": "6541a7286ae49b8e7cc78fd25c88651b09d616f9654004756622bc68b391533c",
+    "updated_at": "2026-12-03T20:34:50Z",
+    "hash": "be907970058fb574631554ca86f8cc8bac69bd15a0313754235798d6955ccdc6",
     "file": "articles/welcome-to-optisigns/getting-started/18823504383891-optisigns-getting-started-guide.md",
     "category": "Welcome to OptiSigns",
     "category_slug": "welcome-to-optisigns",
     "section": "Getting Started",
     "section_slug": "getting-started",
-    "openai_file_id": "file-UejcLekJpyZWQiNqgzkEDx"
+    "openai_file_id": "file-9FmzPMfpJw32PYNTwd9SG7"
   },
   "18399492388371": {
     "id": 18399492388371,
@@ -1530,7 +1530,7 @@
     "title": "How to use Streaming App with OptiSigns",
     "slug": "how-to-use-streaming-app-with-optisigns",
     "url": "https://support.optisigns.com/hc/en-us/articles/16364134190355-How-to-use-Streaming-App-with-OptiSigns",
-    "updated_at": "2026-11-25T17:34:52Z",
+    "updated_at": "2026-12-03T20:24:52Z",
     "hash": "3486e9371356d17858d653a5e325e5790fc7291778bf960cc2aa6ec6cc20c89d",
     "file": "articles/apps-integrations/youtube-other-video-platforms/16364134190355-how-to-use-streaming-app-with-optisigns.md",
     "category": "Apps & Integrations",
@@ -2059,17 +2059,17 @@
   },
   "1500012522362": {
     "id": 1500012522362,
-    "title": "How to use the Web Scripting App",
+    "title": "How to Use the Web Scripting App",
     "slug": "how-to-use-the-web-scripting-app",
-    "url": "https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-use-the-Web-Scripting-App",
-    "updated_at": "2026-11-25T17:54:56Z",
-    "hash": "0e700e6a16c2383532e4fb1aa38281c9e29cb242b6236f55c0a5649ebf1b2046",
+    "url": "https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-Use-the-Web-Scripting-App",
+    "updated_at": "2026-12-03T20:41:16Z",
+    "hash": "cec6ee97603bc7d692427a5d1c38c30431193d1b56f2c96c236fd04b95dce3f0",
     "file": "articles/apps-integrations/websites-urls/1500012522362-how-to-use-the-web-scripting-app.md",
     "category": "Apps & Integrations",
     "category_slug": "apps-integrations",
     "section": "Websites & URLs",
     "section_slug": "websites-urls",
-    "openai_file_id": "file-PCvJdSJ6aseF5pwmx64T8S"
+    "openai_file_id": "file-Nd5ryBAo7G6rN8zmU9xBJk"
   },
   "1500010436341": {
     "id": 1500010436341,
@@ -2510,14 +2510,14 @@
     "title": "Whitelist OptiSigns IP Addresses & Ports",
     "slug": "whitelist-optisigns-ip-addresses-ports",
     "url": "https://support.optisigns.com/hc/en-us/articles/360047275934-Whitelist-OptiSigns-IP-Addresses-Ports",
-    "updated_at": "2026-11-25T17:56:36Z",
-    "hash": "30ef6a148b88c9f81d9795cccbd4e355729c9f8ec0341f714b664e0336bf2fe9",
+    "updated_at": "2026-12-03T18:04:36Z",
+    "hash": "52d954a07d698332852c676ada7938c8722294a4cb17bfec1da79d71b0cdf50a",
     "file": "articles/troubleshooting/networking/360047275934-whitelist-optisigns-ip-addresses-ports.md",
     "category": "Troubleshooting",
     "category_slug": "troubleshooting",
     "section": "Networking",
     "section_slug": "networking",
-    "openai_file_id": "file-R8bHzTFBUdDHjDSkDF1zA8"
+    "openai_file_id": "file-TEWdMSrUzwEEEeA6sAnMc4"
   },
   "360047232054": {
     "id": 360047232054,
@@ -3168,14 +3168,14 @@
     "title": "How to Contact OptiSigns Support",
     "slug": "how-to-contact-optisigns-support",
     "url": "https://support.optisigns.com/hc/en-us/articles/35626165056787-How-to-Contact-OptiSigns-Support",
-    "updated_at": "2026-12-02T20:43:43Z",
-    "hash": "8c9f910ba676e159b81ee27cc22901f7cefad80f4bfb16fe9a9a46d577abddaf",
+    "updated_at": "2026-12-03T05:34:42Z",
+    "hash": "6aa77ea9613274bea3481b5b641175159df93c10811874582af547875ff411ef",
     "file": "articles/welcome-to-optisigns/getting-started/35626165056787-how-to-contact-optisigns-support.md",
     "category": "Welcome to OptiSigns",
     "category_slug": "welcome-to-optisigns",
     "section": "Getting Started",
     "section_slug": "getting-started",
-    "openai_file_id": "file-PjeePLx23AqmAZEqgCFSpP"
+    "openai_file_id": "file-WAv4vo7qmSaNfxyX7wbfRz"
   },
   "29838866920211": {
     "id": 29838866920211,
@@ -3994,14 +3994,14 @@
     "title": "Creating and Using Schedules with OptiSigns",
     "slug": "creating-and-using-schedules-with-optisigns",
     "url": "https://support.optisigns.com/hc/en-us/articles/360016981853-Creating-and-Using-Schedules-with-OptiSigns",
-    "updated_at": "2026-11-25T18:03:17Z",
-    "hash": "64f0d25d3bd6b189b87807b207e258822e4c77e6978c36256e03a83dd9bdcdb0",
+    "updated_at": "2026-12-03T21:04:31Z",
+    "hash": "e48f754d0481cca49ae3a87ca2cfd1e938a12e1210255d143e955199e3a6ac50",
     "file": "articles/create-manage-contents/schedule/360016981853-creating-and-using-schedules-with-optisigns.md",
     "category": "Create & Manage Contents",
     "category_slug": "create-manage-contents",
     "section": "Schedule",
     "section_slug": "schedule",
-    "openai_file_id": "file-Esh4Z3uArE8ZNZZsgTgUzF"
+    "openai_file_id": "file-F3jxKdJdnzZkyxLqSd7HjD"
   },
   "360016484473": {
     "id": 360016484473,
