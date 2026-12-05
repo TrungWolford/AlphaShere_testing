@@ -592,14 +592,14 @@
     "title": "OptiSigns Pro/ProMax Player Troubleshooting Guide",
     "slug": "optisigns-pro-promax-player-troubleshooting-guide",
     "url": "https://support.optisigns.com/hc/en-us/articles/40736654972563-OptiSigns-Pro-ProMax-Player-Troubleshooting-Guide",
-    "updated_at": "2026-11-25T17:47:14Z",
-    "hash": "60887afa050bd6f04b36685c32dd00794a3f2125492f3350e2c96d6c154931a7",
+    "updated_at": "2026-12-04T20:40:15Z",
+    "hash": "09d08864e26ab8dc5887bd8a01c4b04e594c2722d33b3c1e715fe23083749c5c",
     "file": "articles/troubleshooting/optisigns-players/40736654972563-optisigns-pro-promax-player-troubleshooting-guide.md",
     "category": "Troubleshooting",
     "category_slug": "troubleshooting",
     "section": "OptiSigns Players",
     "section_slug": "optisigns-players",
-    "openai_file_id": "file-127mVLnMCgd653EN96tost"
+    "openai_file_id": "file-T4gFBAGAdT8RjB3Nw3oqQx"
   },
   "40671590645651": {
     "id": 40671590645651,
@@ -634,14 +634,14 @@
     "title": "OptiStick Troubleshooting Guide",
     "slug": "optistick-troubleshooting-guide",
     "url": "https://support.optisigns.com/hc/en-us/articles/40147900639891-OptiStick-Troubleshooting-Guide",
-    "updated_at": "2026-11-25T17:04:18Z",
-    "hash": "fcfe4779274ec3e2bef40395cea1b5d98625a3429b3b7d0da77e56b0a66d8f92",
+    "updated_at": "2026-12-04T20:40:12Z",
+    "hash": "18951cdee06927c773ca87add2609f7bdadad72f0ba1efcb845504f5f6233183",
     "file": "articles/troubleshooting/optisigns-players/40147900639891-optistick-troubleshooting-guide.md",
     "category": "Troubleshooting",
     "category_slug": "troubleshooting",
     "section": "OptiSigns Players",
     "section_slug": "optisigns-players",
-    "openai_file_id": "file-UPNfQV9vXFfUTVo6nViKDJ"
+    "openai_file_id": "file-PJvXPcjTbfaT6iPmgdWWLZ"
   },
   "39488874989587": {
     "id": 39488874989587,
@@ -690,14 +690,14 @@
     "title": "Tagging in OptiSigns",
     "slug": "tagging-in-optisigns",
     "url": "https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns",
-    "updated_at": "2026-11-25T17:04:27Z",
-    "hash": "f0bbdf3aca69b2751a39c99c6afbe0a218e2d0a5c1c48c0c6531011787c58399",
+    "updated_at": "2026-12-04T20:40:10Z",
+    "hash": "548f6fe67c7ba130095efbc442e01bbabbd46eadbe124e84a81c9a2196cb645d",
     "file": "articles/how-to-faqs/advanced-topics/38062664690195-tagging-in-optisigns.md",
     "category": "How-to / FAQs",
     "category_slug": "how-to-faqs",
     "section": "Advanced Topics",
     "section_slug": "advanced-topics",
-    "openai_file_id": "file-8bmnkkBgg9nnvqKxJ8Wtx7"
+    "openai_file_id": "file-K7sdTT7j9wmzSTgDDV6PXz"
   },
   "37966066335891": {
     "id": 37966066335891,
@@ -1040,7 +1040,7 @@
     "title": "How to Create & Use Playlists",
     "slug": "how-to-create-use-playlists",
     "url": "https://support.optisigns.com/hc/en-us/articles/28295104605843-How-to-Create-Use-Playlists",
-    "updated_at": "2026-12-03T20:32:10Z",
+    "updated_at": "2026-12-04T22:31:36Z",
     "hash": "9ba14bcaf941c88e29d4d5f574d02e79088dc71c0bc37911a0b8b08e78e3d212",
     "file": "articles/create-manage-contents/playlist/28295104605843-how-to-create-use-playlists.md",
     "category": "Create & Manage Contents",
@@ -1082,28 +1082,28 @@
     "title": "AI Camera App - Quick Start",
     "slug": "ai-camera-app-quick-start",
     "url": "https://support.optisigns.com/hc/en-us/articles/27690296225555-AI-Camera-App-Quick-Start",
-    "updated_at": "2026-11-25T17:32:58Z",
-    "hash": "e8df8f38240418d5829101950bf14a1cfbe4474e752350777b43be1931b1b167",
+    "updated_at": "2026-12-04T20:39:47Z",
+    "hash": "c0f78945021dea73192765c452a3bc6ff148f0f0335df0bf57f3c9583172340e",
     "file": "articles/engage-kiosk/ai-camera/27690296225555-ai-camera-app-quick-start.md",
     "category": "Engage & Kiosk",
     "category_slug": "engage-kiosk",
     "section": "AI Camera",
     "section_slug": "ai-camera",
-    "openai_file_id": "file-WYD115ErcEAJh142cUGbZH"
+    "openai_file_id": "file-44uYckTDtBMCBiH8zKfDkL"
   },
   "27463953562899": {
     "id": 27463953562899,
     "title": "Amazon TV / FireStick Troubleshooting Guide",
     "slug": "amazon-tv-firestick-troubleshooting-guide",
     "url": "https://support.optisigns.com/hc/en-us/articles/27463953562899-Amazon-TV-FireStick-Troubleshooting-Guide",
-    "updated_at": "2026-11-25T17:33:02Z",
-    "hash": "d2d44bf15f3f4c0dd2e6b13ac4214bb3abbc60e3f43d2a4338da5c9681fcf200",
+    "updated_at": "2026-12-04T20:39:45Z",
+    "hash": "ceb1fc4709fc3af33124b0ab9a59919c19b99dcaa028ca833cdaa2cabd30dc47",
     "file": "articles/troubleshooting/fire-tv/27463953562899-amazon-tv-firestick-troubleshooting-guide.md",
     "category": "Troubleshooting",
     "category_slug": "troubleshooting",
     "section": "Fire TV",
     "section_slug": "fire-tv",
-    "openai_file_id": "file-WeaK6EEEzyTYTqnFWYAFoY"
+    "openai_file_id": "file-L1PZ9a2No7Gh28gfHsznmo"
   },
   "27458261258387": {
     "id": 27458261258387,
@@ -1250,28 +1250,28 @@
     "title": "How to setup AeriCast Meet (Wireless Video Conferencing)",
     "slug": "how-to-setup-aericast-meet-wireless-video-conferencing",
     "url": "https://support.optisigns.com/hc/en-us/articles/23030445716883-How-to-setup-AeriCast-Meet-Wireless-Video-Conferencing",
-    "updated_at": "2026-11-25T17:33:41Z",
-    "hash": "4e2c0d959449823c518598de3958fe99c979ded9011c82d07b27660c3bb597fc",
+    "updated_at": "2026-12-04T20:39:40Z",
+    "hash": "ca85bf37710f62c2e54d3da830478034c8f7f3ad08bc0034edb85aaecdf63e36",
     "file": "articles/wireless-presentation-conferences/wireless-presentation-conferences/23030445716883-how-to-setup-aericast-meet-wireless-video-conferencing.md",
     "category": "Wireless Presentation & Conferences",
     "category_slug": "wireless-presentation-conferences",
     "section": "Wireless Presentation & Conferences",
     "section_slug": "wireless-presentation-conferences",
-    "openai_file_id": "file-QHBr7iawo3BYDVb4gEiUJ4"
+    "openai_file_id": "file-DZ3BpWJ3u4vdp2XV5GQcEY"
   },
   "22875592994195": {
     "id": 22875592994195,
     "title": "How to Integrate API and Publish API Data via OptiSync",
     "slug": "how-to-integrate-api-and-publish-api-data-via-optisync",
     "url": "https://support.optisigns.com/hc/en-us/articles/22875592994195-How-to-Integrate-API-and-Publish-API-Data-via-OptiSync",
-    "updated_at": "2026-11-25T17:33:45Z",
-    "hash": "063d94c79d5dd9365ec43ea1e0b15649a01420d094f754ac329aaa083044d401",
+    "updated_at": "2026-12-04T20:39:37Z",
+    "hash": "e21fa3c3e419edbcb116bf23e0a054cd5228d16ac050e3ab8359f09dd792466a",
     "file": "articles/advanced-features/enterprise-app-api-integrations/22875592994195-how-to-integrate-api-and-publish-api-data-via-optisync.md",
     "category": "Advanced Features",
     "category_slug": "advanced-features",
     "section": "Enterprise App & API Integrations",
     "section_slug": "enterprise-app-api-integrations",
-    "openai_file_id": "file-NwiUkiJSdcthgdwmNJSAko"
+    "openai_file_id": "file-8F753kBdtneDYmLKVty7Vq"
   },
   "22474034993043": {
     "id": 22474034993043,
@@ -1306,14 +1306,14 @@
     "title": "How to Use Content Tags in The Playlist",
     "slug": "how-to-use-content-tags-in-the-playlist",
     "url": "https://support.optisigns.com/hc/en-us/articles/20879903340947-How-to-Use-Content-Tags-in-The-Playlist",
-    "updated_at": "2026-11-25T17:33:56Z",
-    "hash": "80f356165e6a7f4eb1879a12403a4bb76ea66a0cea9419e35e78e3783252a108",
+    "updated_at": "2026-12-04T20:39:33Z",
+    "hash": "baab46c9e04f667716c4fecefb465587962da09fd74e82673d9f9a3bce952988",
     "file": "articles/advanced-features/playback-control-campaign-management/20879903340947-how-to-use-content-tags-in-the-playlist.md",
     "category": "Advanced Features",
     "category_slug": "advanced-features",
     "section": "Playback Control & Campaign Management",
     "section_slug": "playback-control-campaign-management",
-    "openai_file_id": "file-HaMDY5C8vSqLvYxBwNMwbW"
+    "openai_file_id": "file-QxciHnoUsE3ZKK5qb9f7dj"
   },
   "20750060900883": {
     "id": 20750060900883,
@@ -1376,7 +1376,7 @@
     "title": "How to Control and Schedule Playlist Items",
     "slug": "how-to-control-and-schedule-playlist-items",
     "url": "https://support.optisigns.com/hc/en-us/articles/20062273670163-How-to-Control-and-Schedule-Playlist-Items",
-    "updated_at": "2026-11-25T16:54:24Z",
+    "updated_at": "2026-12-04T14:34:18Z",
     "hash": "eaa16efcf7c83737c344ae41709cde7ec02bc263a21986bd6d9d525eb1d57f96",
     "file": "articles/advanced-features/playback-control-campaign-management/20062273670163-how-to-control-and-schedule-playlist-items.md",
     "category": "Advanced Features",
@@ -1390,14 +1390,14 @@
     "title": "How to use Secured Dashboard App",
     "slug": "how-to-use-secured-dashboard-app",
     "url": "https://support.optisigns.com/hc/en-us/articles/19589190970771-How-to-use-Secured-Dashboard-App",
-    "updated_at": "2026-11-25T17:34:14Z",
-    "hash": "a62a2e00c2737c09de219467352263d0131d97b619b15419967778eae43844bf",
+    "updated_at": "2026-12-04T20:39:30Z",
+    "hash": "de0481db502e812a2ef11df1db5d8ab76db6a091b269aab2b9bea640e8f79f6d",
     "file": "articles/advanced-features/web-scripting-secured-dashboard/19589190970771-how-to-use-secured-dashboard-app.md",
     "category": "Advanced Features",
     "category_slug": "advanced-features",
     "section": "Web Scripting & Secured Dashboard",
     "section_slug": "web-scripting-secured-dashboard",
-    "openai_file_id": "file-EaZQ6t6dTVjuH6Wq2uBTqs"
+    "openai_file_id": "file-5ELRnNs8xoCTrfV8PSBiAa"
   },
   "19171222981523": {
     "id": 19171222981523,
@@ -1432,7 +1432,7 @@
     "title": "OptiSigns - Getting Started Guide",
     "slug": "optisigns-getting-started-guide",
     "url": "https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide",
-    "updated_at": "2026-12-03T20:34:50Z",
+    "updated_at": "2026-12-04T22:33:40Z",
     "hash": "be907970058fb574631554ca86f8cc8bac69bd15a0313754235798d6955ccdc6",
     "file": "articles/welcome-to-optisigns/getting-started/18823504383891-optisigns-getting-started-guide.md",
     "category": "Welcome to OptiSigns",
@@ -1530,7 +1530,7 @@
     "title": "How to use Streaming App with OptiSigns",
     "slug": "how-to-use-streaming-app-with-optisigns",
     "url": "https://support.optisigns.com/hc/en-us/articles/16364134190355-How-to-use-Streaming-App-with-OptiSigns",
-    "updated_at": "2026-12-03T20:24:52Z",
+    "updated_at": "2026-12-04T22:32:54Z",
     "hash": "3486e9371356d17858d653a5e325e5790fc7291778bf960cc2aa6ec6cc20c89d",
     "file": "articles/apps-integrations/youtube-other-video-platforms/16364134190355-how-to-use-streaming-app-with-optisigns.md",
     "category": "Apps & Integrations",
@@ -1782,14 +1782,14 @@
     "title": "How to Perform Mass Provisioning with OptiSigns",
     "slug": "how-to-perform-mass-provisioning-with-optisigns",
     "url": "https://support.optisigns.com/hc/en-us/articles/4416542923667-How-to-Perform-Mass-Provisioning-with-OptiSigns",
-    "updated_at": "2026-11-25T18:11:53Z",
-    "hash": "5e2929af30eedf2c5ec803659157053358d473feff28348d25c0b950c71092c1",
+    "updated_at": "2026-12-04T20:13:44Z",
+    "hash": "947416b285dd03c252aaa12d4790611707363d1f3bce4f0278df28b53d51781e",
     "file": "articles/advanced-features/mass-deployment-networking/4416542923667-how-to-perform-mass-provisioning-with-optisigns.md",
     "category": "Advanced Features",
     "category_slug": "advanced-features",
     "section": "Mass Deployment & Networking",
     "section_slug": "mass-deployment-networking",
-    "openai_file_id": "file-26pLLzb63H9JCXwzNLzGyJ"
+    "openai_file_id": "file-4b8p4kcW5TrqrfDyHDFWXa"
   },
   "4414552808467": {
     "id": 4414552808467,
@@ -2132,14 +2132,14 @@
     "title": "How to Use the Live TV with Ads App",
     "slug": "how-to-use-the-live-tv-with-ads-app",
     "url": "https://support.optisigns.com/hc/en-us/articles/1500006130902-How-to-Use-the-Live-TV-with-Ads-App",
-    "updated_at": "2026-11-25T18:12:31Z",
-    "hash": "66f905a71f81786f7eeadc2cfbd2fb455539b4044a7e76c9c3c46bd12f0b99a3",
+    "updated_at": "2026-12-04T20:39:28Z",
+    "hash": "1419c9c3d923ab09428fbe1d684fb67b085af613825d305155684e8eaae339d5",
     "file": "articles/engage-kiosk/live-tv-with-ads/1500006130902-how-to-use-the-live-tv-with-ads-app.md",
     "category": "Engage & Kiosk",
     "category_slug": "engage-kiosk",
     "section": "Live TV with Ads",
     "section_slug": "live-tv-with-ads",
-    "openai_file_id": "file-TM84haBKj37KwLDr4MKDZd"
+    "openai_file_id": "file-RXKtP3BrE24CHTQ7SVSjLV"
   },
   "1500006056101": {
     "id": 1500006056101,
@@ -2342,14 +2342,14 @@
     "title": "Advanced: Proof of Play (or Playback report)",
     "slug": "advanced-proof-of-play-or-playback-report",
     "url": "https://support.optisigns.com/hc/en-us/articles/360058936513-Advanced-Proof-of-Play-or-Playback-report",
-    "updated_at": "2026-11-25T17:55:57Z",
-    "hash": "98e63b2f5bbe65e3e16b25eabf943741b2002f58cb7731b19956afbdce9e17a9",
+    "updated_at": "2026-12-04T20:40:08Z",
+    "hash": "f35f3063fe154b8951c1135dbd78a164ac5c762986babf7c7acd1b75d6b7b59f",
     "file": "articles/advanced-features/reporting-analytics/360058936513-advanced-proof-of-play-or-playback-report.md",
     "category": "Advanced Features",
     "category_slug": "advanced-features",
     "section": "Reporting & Analytics",
     "section_slug": "reporting-analytics",
-    "openai_file_id": "file-EGgr9yk76cdKnRiMRYffue"
+    "openai_file_id": "file-77JyuHCbksK4SdQBetLVaJ"
   },
   "360055549854": {
     "id": 360055549854,
@@ -2496,14 +2496,14 @@
     "title": "Edit Screen: What does each option do?",
     "slug": "edit-screen-what-does-each-option-do",
     "url": "https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-does-each-option-do",
-    "updated_at": "2026-11-25T17:56:32Z",
-    "hash": "9a812ac4f9ef5d6b87c77ecbff0cacc6ff06884430c0c193e794d6e619195e12",
+    "updated_at": "2026-12-04T20:39:58Z",
+    "hash": "54d4578aed5047ed66c89cbc9db375d40cf05a90c1feef7fb41c0c315ee25393",
     "file": "articles/troubleshooting/optisigns-player-software/360048914673-edit-screen-what-does-each-option-do.md",
     "category": "Troubleshooting",
     "category_slug": "troubleshooting",
     "section": "OptiSigns Player Software",
     "section_slug": "optisigns-player-software",
-    "openai_file_id": "file-4cFWuHqb4tyfYVpsVZdNRV"
+    "openai_file_id": "file-HvyGt9rabmn5QrsqR6gHsN"
   },
   "360047275934": {
     "id": 360047275934,
@@ -2720,14 +2720,14 @@
     "title": "How to Display Content From Websites That Require a Login",
     "slug": "how-to-display-content-from-websites-that-require-a-login",
     "url": "https://support.optisigns.com/hc/en-us/articles/360037391854-How-to-Display-Content-From-Websites-That-Require-a-Login",
-    "updated_at": "2026-11-25T17:57:19Z",
-    "hash": "acaa1ab432e825ca818806bf6272b29a6dd2026c39800d6688eb43697618a725",
+    "updated_at": "2026-12-04T20:39:56Z",
+    "hash": "a0bf69c39a9a83afb455cbf2539110e7704b06e6472149cc36365c96eb7ab539",
     "file": "articles/advanced-features/web-scripting-secured-dashboard/360037391854-how-to-display-content-from-websites-that-require-a-login.md",
     "category": "Advanced Features",
     "category_slug": "advanced-features",
     "section": "Web Scripting & Secured Dashboard",
     "section_slug": "web-scripting-secured-dashboard",
-    "openai_file_id": "file-92BVrf1v9KAmkEmTB3LWLF"
+    "openai_file_id": "file-WiFw6baD8qGrwE4vbzJNZA"
   },
   "360035538093": {
     "id": 360035538093,
@@ -2818,14 +2818,14 @@
     "title": "How to Create and Use the Split Screen App",
     "slug": "how-to-create-and-use-the-split-screen-app",
     "url": "https://support.optisigns.com/hc/en-us/articles/360026559573-How-to-Create-and-Use-the-Split-Screen-App",
-    "updated_at": "2026-11-25T17:57:39Z",
-    "hash": "c3810d604ca8d333c2b3fc5e9807a543d43808d6d8ee9c1b68efe460412f3641",
+    "updated_at": "2026-12-04T20:39:54Z",
+    "hash": "778110555946429d059a14be69a4a85781cff053695eb211a12a338baa536d30",
     "file": "articles/create-manage-contents/splitscreen-multi-zones/360026559573-how-to-create-and-use-the-split-screen-app.md",
     "category": "Create & Manage Contents",
     "category_slug": "create-manage-contents",
     "section": "SplitScreen - Multi Zones",
     "section_slug": "splitscreen-multi-zones",
-    "openai_file_id": "file-JeNLtsBc6a7GuE6DgntuPE"
+    "openai_file_id": "file-AdErzAmc37ggyAgGvV9uEF"
   },
   "360025661053": {
     "id": 360025661053,
@@ -2902,14 +2902,14 @@
     "title": "What types of files are supported?",
     "slug": "what-types-of-files-are-supported",
     "url": "https://support.optisigns.com/hc/en-us/articles/360016342373-What-types-of-files-are-supported",
-    "updated_at": "2026-11-25T17:57:53Z",
-    "hash": "e6dd71402a7ecd7a26ef2546500c15962a0cfeac5f1e6d287ae9b8abd74243ea",
+    "updated_at": "2026-12-04T20:39:49Z",
+    "hash": "587c8da951e00c4d1ed5294225e716c386aa9965e1bc1bebd501bb3663c3a3b1",
     "file": "articles/create-manage-contents/files/360016342373-what-types-of-files-are-supported.md",
     "category": "Create & Manage Contents",
     "category_slug": "create-manage-contents",
     "section": "Files",
     "section_slug": "files",
-    "openai_file_id": "file-BHTZcVfZukWZ4go9koDCSg"
+    "openai_file_id": "file-YTK9xxMDUub2vth7qxs45a"
   },
   "42305104960147": {
     "id": 42305104960147,
@@ -3000,14 +3000,14 @@
     "title": "How to get the most out of your Digital Signs",
     "slug": "how-to-get-the-most-out-of-your-digital-signs",
     "url": "https://support.optisigns.com/hc/en-us/articles/25607930101907-How-to-get-the-most-out-of-your-Digital-Signs",
-    "updated_at": "2026-11-25T17:58:19Z",
-    "hash": "26c9bffa43c7fc9bdbc809064d2f3f1d34ef0f4d7e16fa03a60ad150864d5125",
+    "updated_at": "2026-12-04T20:39:42Z",
+    "hash": "5f65de059e8029ea28da66090d0f4ad6cc68c6e7527904620f996693d45fd8d4",
     "file": "articles/welcome-to-optisigns/getting-started/25607930101907-how-to-get-the-most-out-of-your-digital-signs.md",
     "category": "Welcome to OptiSigns",
     "category_slug": "welcome-to-optisigns",
     "section": "Getting Started",
     "section_slug": "getting-started",
-    "openai_file_id": "file-FLpLKRFWNtE9vPs8QhA29G"
+    "openai_file_id": "file-USMgq1DrcYYg4SPK9MZXb4"
   },
   "18986181635859": {
     "id": 18986181635859,
@@ -3336,14 +3336,14 @@
     "title": "Widgets in Designer",
     "slug": "widgets-in-designer",
     "url": "https://support.optisigns.com/hc/en-us/articles/42436941395475-Widgets-in-Designer",
-    "updated_at": "2026-11-25T18:00:33Z",
-    "hash": "05a51b7d09555acc1f2a9bb9504e1f47e00c4d8021f1c22a03c728af98685005",
+    "updated_at": "2026-12-04T20:40:17Z",
+    "hash": "dda9428f6d33aa1cfb7d92e0ad24e10965f1766d370d3d1ade95c50a9063c529",
     "file": "articles/designer/designer-features/42436941395475-widgets-in-designer.md",
     "category": "Designer",
     "category_slug": "designer",
     "section": "Designer Features",
     "section_slug": "designer-features",
-    "openai_file_id": "file-UCTKNorgcbZcjgLGUy3sQZ"
+    "openai_file_id": "file-JiJmgqYFsxPF8YSQpZz4qi"
   },
   "33468569218067": {
     "id": 33468569218067,
@@ -3448,14 +3448,14 @@
     "title": "What hardware and devices are supported?",
     "slug": "what-hardware-and-devices-are-supported",
     "url": "https://support.optisigns.com/hc/en-us/articles/360021855653-What-hardware-and-devices-are-supported",
-    "updated_at": "2026-11-25T18:01:03Z",
-    "hash": "49f6f59ec484f27dabf77216952d7532e00859b6f69ff9f258196ca729d3ee0d",
+    "updated_at": "2026-12-04T20:39:51Z",
+    "hash": "a0df6356433d14c7a983a4619c729a5fefdf538a198a2d47f60d9a6488f47950",
     "file": "articles/how-to-faqs/faq/360021855653-what-hardware-and-devices-are-supported.md",
     "category": "How-to / FAQs",
     "category_slug": "how-to-faqs",
     "section": "FAQ",
     "section_slug": "faq",
-    "openai_file_id": "file-U5Fq8R2YoT1kbjXTk7vzSg"
+    "openai_file_id": "file-S8pCxhA2vicoGiERRESmr5"
   },
   "360019588654": {
     "id": 360019588654,
@@ -3714,14 +3714,14 @@
     "title": "How to use AeriCast Add-on for Wireless Presentation and Video Conferencing",
     "slug": "how-to-use-aericast-add-on-for-wireless-presentation-and-video-conferencing",
     "url": "https://support.optisigns.com/hc/en-us/articles/14502723487379-How-to-use-AeriCast-Add-on-for-Wireless-Presentation-and-Video-Conferencing",
-    "updated_at": "2026-11-25T18:02:10Z",
-    "hash": "7c703e87a53e8a0e4f508175526ee9e21c7cf84939204229dbc9a701eefed5ae",
+    "updated_at": "2026-12-04T20:39:26Z",
+    "hash": "2eb0e6170b5e8ee20ab3226b6bcbef5d340eb299ea73b02dd6ce5693a83e4dae",
     "file": "articles/wireless-presentation-conferences/wireless-presentation-conferences/14502723487379-how-to-use-aericast-add-on-for-wireless-presentation-and-video-conferencing.md",
     "category": "Wireless Presentation & Conferences",
     "category_slug": "wireless-presentation-conferences",
     "section": "Wireless Presentation & Conferences",
     "section_slug": "wireless-presentation-conferences",
-    "openai_file_id": "file-GRB1z2xkrXNDkUa3mSNi2A"
+    "openai_file_id": "file-PD951YaRPXvbajEyaRahxN"
   },
   "4404616314515": {
     "id": 4404616314515,
@@ -3910,14 +3910,14 @@
     "title": "Update OptiSigns player on OptiSigns Pro Player (Gen 2) via script",
     "slug": "update-optisigns-player-on-optisigns-pro-player-gen-2-via-script",
     "url": "https://support.optisigns.com/hc/en-us/articles/21449362442003-Update-OptiSigns-player-on-OptiSigns-Pro-Player-Gen-2-via-script",
-    "updated_at": "2026-11-25T18:03:01Z",
-    "hash": "d3f631f1c2ec03e7f586e071687b9e9126cb2c89e79f7d90724907b1652fb504",
+    "updated_at": "2026-12-04T20:39:35Z",
+    "hash": "4e9ee66024ca343552488d7b104d71a82938d8fe49cfbbc62e2b6807594fe81f",
     "file": "articles/troubleshooting/optisigns-players/21449362442003-update-optisigns-player-on-optisigns-pro-player-gen-2-via-script.md",
     "category": "Troubleshooting",
     "category_slug": "troubleshooting",
     "section": "OptiSigns Players",
     "section_slug": "optisigns-players",
-    "openai_file_id": "file-63ctdJNDjygJGLVha46Paf"
+    "openai_file_id": "file-ECZijNRhBLpemMzCanqruu"
   },
   "12454101966355": {
     "id": 12454101966355,
@@ -3994,7 +3994,7 @@
     "title": "Creating and Using Schedules with OptiSigns",
     "slug": "creating-and-using-schedules-with-optisigns",
     "url": "https://support.optisigns.com/hc/en-us/articles/360016981853-Creating-and-Using-Schedules-with-OptiSigns",
-    "updated_at": "2026-12-03T21:04:31Z",
+    "updated_at": "2026-12-04T22:27:29Z",
     "hash": "e48f754d0481cca49ae3a87ca2cfd1e938a12e1210255d143e955199e3a6ac50",
     "file": "articles/create-manage-contents/schedule/360016981853-creating-and-using-schedules-with-optisigns.md",
     "category": "Create & Manage Contents",
@@ -4904,14 +4904,14 @@
     "title": "How to Use the Flash Message App",
     "slug": "how-to-use-the-flash-message-app",
     "url": "https://support.optisigns.com/hc/en-us/articles/360052827713-How-to-Use-the-Flash-Message-App",
-    "updated_at": "2026-11-25T18:07:09Z",
-    "hash": "7cc576f14d3bc2ba9fc350c6036cf2130594c518fbd769edc569ff4c99775ddb",
+    "updated_at": "2026-12-04T20:40:06Z",
+    "hash": "dd3bf86888819d20b7263c5b0287632312dce0171130bae09f1b65eb59c4ca9d",
     "file": "articles/apps-integrations/emergency-alert-apps/360052827713-how-to-use-the-flash-message-app.md",
     "category": "Apps & Integrations",
     "category_slug": "apps-integrations",
     "section": "Emergency Alert Apps",
     "section_slug": "emergency-alert-apps",
-    "openai_file_id": "file-HysYzWERYFvc88xmmaqsGQ"
+    "openai_file_id": "file-ASook42CuFyufADSWaJ3wA"
   },
   "360052513253": {
     "id": 360052513253,
@@ -5030,28 +5030,28 @@
     "title": "How to Use the Dropbox App",
     "slug": "how-to-use-the-dropbox-app",
     "url": "https://support.optisigns.com/hc/en-us/articles/360050665413-How-to-Use-the-Dropbox-App",
-    "updated_at": "2026-11-30T20:39:35Z",
-    "hash": "315ee937aeb9c02e680d446c240d4d4714efb4fb131989c02deacbb9bf96fa1b",
+    "updated_at": "2026-12-04T20:40:03Z",
+    "hash": "ea6d23f31fe58901266453937aff751bf50e83ea144268c8b212703f1db8cdf4",
     "file": "articles/apps-integrations/microsoft-apps/360050665413-how-to-use-the-dropbox-app.md",
     "category": "Apps & Integrations",
     "category_slug": "apps-integrations",
     "section": "Microsoft Apps",
     "section_slug": "microsoft-apps",
-    "openai_file_id": "file-8ktYqGQQJuDzNEJ6sDz8u8"
+    "openai_file_id": "file-Yc7cDhj9FWk9WURRF9PCtw"
   },
   "360050665253": {
     "id": 360050665253,
     "title": "How to Use the OneDrive App",
     "slug": "how-to-use-the-onedrive-app",
     "url": "https://support.optisigns.com/hc/en-us/articles/360050665253-How-to-Use-the-OneDrive-App",
-    "updated_at": "2026-11-30T20:52:59Z",
-    "hash": "c7ea26d256c0f0257662baa99d614a236ceea203c53ea01211dc80dc6b8d94a3",
+    "updated_at": "2026-12-04T20:40:01Z",
+    "hash": "0adc10ef8c5349b2775a85eccf0a290b2ea92b22de8238bb88931f36714b4f75",
     "file": "articles/apps-integrations/microsoft-apps/360050665253-how-to-use-the-onedrive-app.md",
     "category": "Apps & Integrations",
     "category_slug": "apps-integrations",
     "section": "Microsoft Apps",
     "section_slug": "microsoft-apps",
-    "openai_file_id": "file-PVJDDQJYoXJVZ6cG16Kykn"
+    "openai_file_id": "file-7rTcWWrYvzDzkrtXjTid8F"
   },
   "360050664913": {
     "id": 360050664913,
