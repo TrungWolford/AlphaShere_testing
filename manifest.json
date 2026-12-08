@@ -1,4 +1,18 @@
 {
+  "58353855836307": {
+    "id": 58353855836307,
+    "title": "How to Use Trash to Restore Deleted Content",
+    "slug": "how-to-use-trash-to-restore-deleted-content",
+    "url": "https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content",
+    "updated_at": "2026-12-07T23:06:29Z",
+    "hash": "23909ccee57094ee718fb1a61870cfff9c63c615840185322fa2ca4dca31379a",
+    "file": "articles/how-to-faqs/files-assets-management/58353855836307-how-to-use-trash-to-restore-deleted-content.md",
+    "category": "How-to / FAQs",
+    "category_slug": "how-to-faqs",
+    "section": "Files/Assets Management",
+    "section_slug": "files-assets-management",
+    "openai_file_id": "file-HgxwwPKrPTjUZLGW3AfQAg"
+  },
   "58092679349907": {
     "id": 58092679349907,
     "title": "How to Use the 25Live App",
@@ -270,14 +284,14 @@
     "title": "OptiDev Add-on - Free Trial and Pricing",
     "slug": "optidev-add-on-free-trial-and-pricing",
     "url": "https://support.optisigns.com/hc/en-us/articles/54095075680275-OptiDev-Add-on-Free-Trial-and-Pricing",
-    "updated_at": "2026-11-25T18:11:48Z",
-    "hash": "ed4309fd6f6d3de181fc7e8f54fda158559af12bd76d9407b521b56959023931",
+    "updated_at": "2026-12-07T21:27:07Z",
+    "hash": "b97465db6839979447a26d6cf92eeeaf870a6c7a301a79540312a24c1bf88eb3",
     "file": "articles/advanced-features/advanced-features/54095075680275-optidev-add-on-free-trial-and-pricing.md",
     "category": "Advanced Features",
     "category_slug": "advanced-features",
     "section": "Advanced Features",
     "section_slug": "advanced-features",
-    "openai_file_id": "file-VziJU97xuLJehK9L4YCY8x"
+    "openai_file_id": "file-BPSr3TrL63pZraW4GE4WBF"
   },
   "53952018650515": {
     "id": 53952018650515,
@@ -1614,14 +1628,14 @@
     "title": "OptiSigns IoT Sensor Add-on - Quick Start",
     "slug": "optisigns-iot-sensor-add-on-quick-start",
     "url": "https://support.optisigns.com/hc/en-us/articles/13097501958291-OptiSigns-IoT-Sensor-Add-on-Quick-Start",
-    "updated_at": "2026-11-25T17:53:21Z",
-    "hash": "0861eb49a515b5cfb48416b65395e485fa82deb00c5812635545c5e6d02ffdfe",
+    "updated_at": "2026-12-07T21:30:16Z",
+    "hash": "5f48995ab834e4e4dc14d74f0fa4be467283a81a1e2465f0f2a286700086f0e7",
     "file": "articles/engage-kiosk/sensors-iot/13097501958291-optisigns-iot-sensor-add-on-quick-start.md",
     "category": "Engage & Kiosk",
     "category_slug": "engage-kiosk",
     "section": "Sensors & IoT",
     "section_slug": "sensors-iot",
-    "openai_file_id": "file-PMEEcYSf8aqZBZhFet75PG"
+    "openai_file_id": "file-8734mgbcaQ1tdr3aiRo4vu"
   },
   "12947300131731": {
     "id": 12947300131731,
@@ -2258,14 +2272,14 @@
     "title": "Billing: Changing Plans or Screen Counts",
     "slug": "billing-changing-plans-or-screen-counts",
     "url": "https://support.optisigns.com/hc/en-us/articles/1500000493782-Billing-Changing-Plans-or-Screen-Counts",
-    "updated_at": "2026-11-25T17:55:39Z",
-    "hash": "20f598ad85dc1ae343246d57eeaa932a45c41a69c4276db824d6355d0f4e4732",
+    "updated_at": "2026-12-07T21:28:22Z",
+    "hash": "c96281b94dfd3a2851fbb0936bfa2908035ef8df9fb6393ee8f2ab410f0a80d0",
     "file": "articles/accounts-security/billing-account-management/1500000493782-billing-changing-plans-or-screen-counts.md",
     "category": "Accounts & Security",
     "category_slug": "accounts-security",
     "section": "Billing & Account Management",
     "section_slug": "billing-account-management",
-    "openai_file_id": "file-61hMGE8A41LStWb3NNmBA8"
+    "openai_file_id": "file-6sFFT345sN5fu4knZwZoMs"
   },
   "1500000485202": {
     "id": 1500000485202,
@@ -2398,14 +2412,14 @@
     "title": "Remotely Control and Command OptiSigns Devices",
     "slug": "remotely-control-and-command-optisigns-devices",
     "url": "https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices",
-    "updated_at": "2026-11-25T17:56:12Z",
-    "hash": "bd27d385312011525d1d9b61cb0683eca9b2c56d6baa72d8c899bbf859b6487b",
+    "updated_at": "2026-12-07T21:34:27Z",
+    "hash": "db922bbeb6fc6ae197d8b677c67a05f40c50acb1d92398809679e00b2f5ba8d0",
     "file": "articles/advanced-features/device-management/360055486554-remotely-control-and-command-optisigns-devices.md",
     "category": "Advanced Features",
     "category_slug": "advanced-features",
     "section": "Device Management",
     "section_slug": "device-management",
-    "openai_file_id": "file-T5ZQE8wp9hDjPDh44diLDd"
+    "openai_file_id": "file-RCRD3m9kV1612mKUzx8tV6"
   },
   "360057146573": {
     "id": 360057146573,
@@ -2832,14 +2846,14 @@
     "title": "How Can I Remove/Delete Uploaded Files or Assets?",
     "slug": "how-can-i-remove-delete-uploaded-files-or-assets",
     "url": "https://support.optisigns.com/hc/en-us/articles/360025661053-How-Can-I-Remove-Delete-Uploaded-Files-or-Assets",
-    "updated_at": "2026-11-25T16:56:10Z",
-    "hash": "2ef37f1e8cf366d607a4423d08a9f90f1916737a5b3a3a89057e993315c14b1c",
+    "updated_at": "2026-12-07T23:07:06Z",
+    "hash": "a5a98af8ee25d10ae7bf77aba5ef0feda5b390d759874d3902461fb6ebaaa1f1",
     "file": "articles/how-to-faqs/files-assets-management/360025661053-how-can-i-remove-delete-uploaded-files-or-assets.md",
     "category": "How-to / FAQs",
     "category_slug": "how-to-faqs",
     "section": "Files/Assets Management",
     "section_slug": "files-assets-management",
-    "openai_file_id": "file-LCDM5HYTFxKBvT3cZmbd5h"
+    "openai_file_id": "file-4jb392AjpQxgTTUWMZGspn"
   },
   "360025626853": {
     "id": 360025626853,
@@ -3168,7 +3182,7 @@
     "title": "How to Contact OptiSigns Support",
     "slug": "how-to-contact-optisigns-support",
     "url": "https://support.optisigns.com/hc/en-us/articles/35626165056787-How-to-Contact-OptiSigns-Support",
-    "updated_at": "2026-12-03T05:34:42Z",
+    "updated_at": "2026-12-07T18:21:48Z",
     "hash": "6aa77ea9613274bea3481b5b641175159df93c10811874582af547875ff411ef",
     "file": "articles/welcome-to-optisigns/getting-started/35626165056787-how-to-contact-optisigns-support.md",
     "category": "Welcome to OptiSigns",
@@ -3210,14 +3224,14 @@
     "title": "Cancel, Pause or Downgrade Your Subscription",
     "slug": "cancel-pause-or-downgrade-your-subscription",
     "url": "https://support.optisigns.com/hc/en-us/articles/17639078588691-Cancel-Pause-or-Downgrade-Your-Subscription",
-    "updated_at": "2026-11-25T17:59:59Z",
-    "hash": "c63014878a668091c386a96c468f6c82044c99d38d3680450a20f58e2c255d19",
+    "updated_at": "2026-12-07T21:25:45Z",
+    "hash": "ab6df6f126a200129018e9386c4913c505d2d254dbec487129f081fa0331e76f",
     "file": "articles/accounts-security/billing-account-management/17639078588691-cancel-pause-or-downgrade-your-subscription.md",
     "category": "Accounts & Security",
     "category_slug": "accounts-security",
     "section": "Billing & Account Management",
     "section_slug": "billing-account-management",
-    "openai_file_id": "file-LK5TvoM4oGgVcwg1eWD5id"
+    "openai_file_id": "file-QjVbuEREU3WQWUdgRxjE9j"
   },
   "6636047009427": {
     "id": 6636047009427,
@@ -3336,7 +3350,7 @@
     "title": "Widgets in Designer",
     "slug": "widgets-in-designer",
     "url": "https://support.optisigns.com/hc/en-us/articles/42436941395475-Widgets-in-Designer",
-    "updated_at": "2026-12-04T20:40:17Z",
+    "updated_at": "2026-12-07T20:01:44Z",
     "hash": "dda9428f6d33aa1cfb7d92e0ad24e10965f1766d370d3d1ade95c50a9063c529",
     "file": "articles/designer/designer-features/42436941395475-widgets-in-designer.md",
     "category": "Designer",
@@ -3364,14 +3378,14 @@
     "title": "Billing for Multiple Locations: Sub-Accounts and Team Billing",
     "slug": "billing-for-multiple-locations-sub-accounts-and-team-billing",
     "url": "https://support.optisigns.com/hc/en-us/articles/17129313173395-Billing-for-Multiple-Locations-Sub-Accounts-and-Team-Billing",
-    "updated_at": "2026-11-25T18:00:42Z",
-    "hash": "582b4ee9325aa1c284478be2468757fc2ea9ff64fd37f68cec29ea1421bf6086",
+    "updated_at": "2026-12-07T18:55:03Z",
+    "hash": "d07e86f281110bf69508eff05619b62243bb3d20c4021a1cb95ad0db769ee35c",
     "file": "articles/accounts-security/billing-account-management/17129313173395-billing-for-multiple-locations-sub-accounts-and-team-billing.md",
     "category": "Accounts & Security",
     "category_slug": "accounts-security",
     "section": "Billing & Account Management",
     "section_slug": "billing-account-management",
-    "openai_file_id": "file-Jv7aCzE7uWTgDtqtEwDQ3U"
+    "openai_file_id": "file-N2BKSh2N55vLmT7nLp82QA"
   },
   "14726570281875": {
     "id": 14726570281875,
@@ -3448,14 +3462,14 @@
     "title": "What hardware and devices are supported?",
     "slug": "what-hardware-and-devices-are-supported",
     "url": "https://support.optisigns.com/hc/en-us/articles/360021855653-What-hardware-and-devices-are-supported",
-    "updated_at": "2026-12-04T20:39:51Z",
-    "hash": "a0df6356433d14c7a983a4619c729a5fefdf538a198a2d47f60d9a6488f47950",
+    "updated_at": "2026-12-07T17:10:39Z",
+    "hash": "e841490ded1b9e5f8b021a0a2b1edc2dbeac677354a50ef85168f5514c0f883c",
     "file": "articles/how-to-faqs/faq/360021855653-what-hardware-and-devices-are-supported.md",
     "category": "How-to / FAQs",
     "category_slug": "how-to-faqs",
     "section": "FAQ",
     "section_slug": "faq",
-    "openai_file_id": "file-S8pCxhA2vicoGiERRESmr5"
+    "openai_file_id": "file-Ac8uU6yrohDWJ6C9j5FBLK"
   },
   "360019588654": {
     "id": 360019588654,
@@ -3700,14 +3714,14 @@
     "title": "Amazon Signage Devices: Signage Sticks and Signage Displays",
     "slug": "amazon-signage-devices-signage-sticks-and-signage-displays",
     "url": "https://support.optisigns.com/hc/en-us/articles/34087061669523-Amazon-Signage-Devices-Signage-Sticks-and-Signage-Displays",
-    "updated_at": "2026-11-25T18:02:06Z",
-    "hash": "af39c461a256c0ce0ed6b67255be49e359f1a57124fdda814afb3b3e5c85e27a",
+    "updated_at": "2026-12-07T17:12:08Z",
+    "hash": "c16cb1239da350f767c7dc5dd8c1620a0be46e57cf6fc5fd3672addbe2c85de3",
     "file": "articles/setup-screens/use-your-players/34087061669523-amazon-signage-devices-signage-sticks-and-signage-displays.md",
     "category": "Setup Screens",
     "category_slug": "setup-screens",
     "section": "Use Your Players",
     "section_slug": "use-your-players",
-    "openai_file_id": "file-Tx7KD5zmyfLZXnHnBq8FBc"
+    "openai_file_id": "file-GYDqYShZf2ys24HEbm5Wkn"
   },
   "14502723487379": {
     "id": 14502723487379,
@@ -3826,14 +3840,14 @@
     "title": "OptiSigns Pro Player Advanced Features",
     "slug": "optisigns-pro-player-advanced-features",
     "url": "https://support.optisigns.com/hc/en-us/articles/35577511423635-OptiSigns-Pro-Player-Advanced-Features",
-    "updated_at": "2026-11-25T18:02:36Z",
-    "hash": "441d6647389b49470d09ff9f32b3ab3630d87f53f09f2c783210e80f23a236d5",
+    "updated_at": "2026-12-07T21:32:17Z",
+    "hash": "2c4d94b874f16e7cd58081f688b57e6654300755b2db6db89502206161104ae8",
     "file": "articles/setup-screens/use-optisigns-players/35577511423635-optisigns-pro-player-advanced-features.md",
     "category": "Setup Screens",
     "category_slug": "setup-screens",
     "section": "Use OptiSigns Players",
     "section_slug": "use-optisigns-players",
-    "openai_file_id": "file-WizDHswRcjZj4v5utBGfK4"
+    "openai_file_id": "file-TgKAN1a7jtvhVKGgnZmSAh"
   },
   "14502378549907": {
     "id": 14502378549907,
@@ -4022,14 +4036,14 @@
     "title": "Where to Buy OptiSigns Devices",
     "slug": "where-to-buy-optisigns-devices",
     "url": "https://support.optisigns.com/hc/en-us/articles/32129032857875-Where-to-Buy-OptiSigns-Devices",
-    "updated_at": "2026-11-25T18:03:24Z",
-    "hash": "5d2c8aaed9d92efb39470770181e1ebe42c11bac842d28ee1bce13997350ca81",
+    "updated_at": "2026-12-07T17:13:19Z",
+    "hash": "bd8e1cf53e7dd05a59610387776828b0dd2827a160f9171090febf4a45d3f1c5",
     "file": "articles/setup-screens/use-optisigns-players/32129032857875-where-to-buy-optisigns-devices.md",
     "category": "Setup Screens",
     "category_slug": "setup-screens",
     "section": "Use OptiSigns Players",
     "section_slug": "use-optisigns-players",
-    "openai_file_id": "file-KV5cUr4AWi4jgKqi2xHDPM"
+    "openai_file_id": "file-HS3DthXN5fw7THHGzwSqya"
   },
   "11784310183571": {
     "id": 11784310183571,
@@ -4386,14 +4400,14 @@
     "title": "How to Use the CAP Alert App",
     "slug": "how-to-use-the-cap-alert-app",
     "url": "https://support.optisigns.com/hc/en-us/articles/6604468198291-How-to-Use-the-CAP-Alert-App",
-    "updated_at": "2026-11-25T18:12:16Z",
-    "hash": "a6c3e2cd82b4a9c2ccece04ef3aebe580f80f72923cc6639c96e907f658bc5de",
+    "updated_at": "2026-12-07T19:12:10Z",
+    "hash": "0865bcb1578c3a1b67e34785e77f8808cbe2c95dc1c04467aa9b33a74f32e0e0",
     "file": "articles/apps-integrations/emergency-alert-apps/6604468198291-how-to-use-the-cap-alert-app.md",
     "category": "Apps & Integrations",
     "category_slug": "apps-integrations",
     "section": "Emergency Alert Apps",
     "section_slug": "emergency-alert-apps",
-    "openai_file_id": "file-Kw7htRxrCzd5LTT6on1cAV"
+    "openai_file_id": "file-YTMcm9U3T4PEdcbeHKWhZV"
   },
   "6091289267475": {
     "id": 6091289267475,
@@ -5310,28 +5324,28 @@
     "title": "How to Use the CountUp App",
     "slug": "how-to-use-the-countup-app",
     "url": "https://support.optisigns.com/hc/en-us/articles/360041222994-How-to-Use-the-CountUp-App",
-    "updated_at": "2026-11-25T18:08:55Z",
-    "hash": "ccb9025c6462a49155c721c3af5b34ea9aef4341e96edf2ec6a420907d32ae26",
+    "updated_at": "2026-12-07T18:20:38Z",
+    "hash": "9332e8a435f1f0c9a2faff1306318bd78e8a4305b54aebf4b657b70d099547b7",
     "file": "articles/apps-integrations/social-media/360041222994-how-to-use-the-countup-app.md",
     "category": "Apps & Integrations",
     "category_slug": "apps-integrations",
     "section": "Social Media",
     "section_slug": "social-media",
-    "openai_file_id": "file-VUnS2Pj1gTJNNizEq3MmSD"
+    "openai_file_id": "file-6SMyiU79m5KHFRgcAP5AX8"
   },
   "360041638433": {
     "id": 360041638433,
     "title": "How to Use the CountDown App",
     "slug": "how-to-use-the-countdown-app",
     "url": "https://support.optisigns.com/hc/en-us/articles/360041638433-How-to-Use-the-CountDown-App",
-    "updated_at": "2026-11-25T18:08:59Z",
-    "hash": "fad034ecb2ee739d077651ef8c51f58919944ca2db302c9dfa823e719ecd8a66",
+    "updated_at": "2026-12-07T20:02:09Z",
+    "hash": "79f8306e98c687b5859b0286351f186c434fbe8038934c57e9b23ffd21b1f648",
     "file": "articles/apps-integrations/others/360041638433-how-to-use-the-countdown-app.md",
     "category": "Apps & Integrations",
     "category_slug": "apps-integrations",
     "section": "Others",
     "section_slug": "others",
-    "openai_file_id": "file-1fvjzVqJ1LgCutAB2XKwKA"
+    "openai_file_id": "file-QV6UMfqerBZ8GSsQsKRh6S"
   },
   "360041481553": {
     "id": 360041481553,
